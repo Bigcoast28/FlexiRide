@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation - FlexiRide</title>
+    <meta name="description" content="Réservez votre véhicule FlexiRide à Abidjan. Processus simple et rapide pour votre location de véhicule premium.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-car-front-fill me-2"></i>FlexiRide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="produits.html">Produits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="apropos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item position-relative">
+                        <a class="nav-link" href="panier.html">
+                            <i class="bi bi-cart3"></i>
+                            <span class="cart-count badge bg-primary position-absolute top-0 start-100 translate-middle" style="display: none;">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary ms-lg-3 active" href="produits.html">Commander</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-primary-blue text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="fw-bold">Réservez votre véhicule</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="index.html" class="text-white">Accueil</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">Réservation</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Steps -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <ul class="nav nav-pills justify-content-center">
+                        <li class="nav-item mx-2">
+                            <a class="nav-link active" href="#">
+                                <span class="badge bg-primary-blue rounded-circle me-2">1</span>
+                                Choix du véhicule
+                            </a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link disabled" href="#">
+                                <span class="badge bg-secondary rounded-circle me-2">2</span>
+                                Informations personnelles
+                            </a>
+                        </li>
+                        <li class="nav-item mx-2">
+                            <a class="nav-link disabled" href="#">
+                                <span class="badge bg-secondary rounded-circle me-2">3</span>
+                                Confirmation
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm mb-4">
+                        <div class="card-header bg-primary-blue text-white">
+                            <h5 class="mb-0"><i class="bi bi-car-front me-2"></i> Sélectionnez votre véhicule</h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="row g-3">
+                                <!-- Vehicle 1 -->
+                                <div class="col-md-6">
+                                    <div class="card vehicle-select-card h-100">
+                                        <div class="card-body text-center">
+                                            <img src="http://static.photos/automotive/640x360/1" class="img-fluid mb-3" alt="Toyota Corolla">
+                                            <h5 class="fw-bold">Toyota Corolla</h5>
+                                            <p class="text-muted mb-2"><i class="bi bi-people-fill me-1"></i> 5 passagers</p>
+                                            <ul class="list-unstyled text-start mb-3">
+                                                <li><i class="bi bi-speedometer2 me-2"></i> Automatique</li>
+                                                <li><i class="bi bi-droplet-fill me-2"></i> Essence</li>
+                                                <li><i class="bi bi-snow me-2"></i> Climatisation</li>
+                                            </ul>
+                                            <h5 class="fw-bold text-primary-blue mb-3">25,000 FCFA/jour</h5>
+                                            <button class="btn btn-outline-primary select-vehicle-btn">Sélectionner</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Vehicle 2 -->
+                                <div class="col-md-6">
+                                    <div class="card vehicle-select-card h-100">
+                                        <div class="card-body text-center">
+                                            <img src="http://static.photos/automotive/640x360/2" class="img-fluid mb-3" alt="Toyota RAV4">
+                                            <h5 class="fw-bold">Toyota RAV4</h5>
+                                            <p class="text-muted mb-2"><i class="bi bi-people-fill me-1"></i> 5 passagers</p>
+                                            <ul class="list-unstyled text-start mb-3">
+                                                <li><i class="bi bi-speedometer2 me-2"></i> Automatique</li>
+                                                <li><i class="bi bi-droplet-fill me-2"></i> Essence</li>
+                                                <li><i class="bi bi-snow me-2"></i> Climatisation</li>
+                                            </ul>
+                                            <h5 class="fw-bold text-primary-blue mb-3">35,000 FCFA/jour</h5>
+                                            <button class="btn btn-outline-primary select-vehicle-btn">Sélectionner</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Vehicle 3 -->
+                                <div class="col-md-6">
+                                    <div class="card vehicle-select-card h-100">
+                                        <div class="card-body text-center">
+                                            <img src="http://static.photos/automotive/640x360/3" class="img-fluid mb-3" alt="Toyota Land Cruiser">
+                                            <h5 class="fw-bold">Toyota Land Cruiser</h5>
+                                            <p class="text-muted mb-2"><i class="bi bi-people-fill me-1"></i> 7 passagers</p>
+                                            <ul class="list-unstyled text-start mb-3">
+                                                <li><i class="bi bi-speedometer2 me-2"></i> Automatique</li>
+                                                <li><i class="bi bi-droplet-fill me-2"></i> Diesel</li>
+                                                <li><i class="bi bi-snow me-2"></i> Climatisation</li>
+                                            </ul>
+                                            <h5 class="fw-bold text-primary-blue mb-3">50,000 FCFA/jour</h5>
+                                            <button class="btn btn-outline-primary select-vehicle-btn">Sélectionner</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Vehicle 4 -->
+                                <div class="col-md-6">
+                                    <div class="card vehicle-select-card h-100">
+                                        <div class="card-body text-center">
+                                            <img src="http://static.photos/automotive/640x360/4" class="img-fluid mb-3" alt="Hyundai Grand i10">
+                                            <h5 class="fw-bold">Hyundai Grand i10</h5>
+                                            <p class="text-muted mb-2"><i class="bi bi-people-fill me-1"></i> 5 passagers</p>
+                                            <ul class="list-unstyled text-start mb-3">
+                                                <li><i class="bi bi-speedometer2 me-2"></i> Manuelle</li>
+                                                <li><i class="bi bi-droplet-fill me-2"></i> Essence</li>
+                                                <li><i class="bi bi-snow me-2"></i> Climatisation</li>
+                                            </ul>
+                                            <h5 class="fw-bold text-primary-blue mb-3">20,000 FCFA/jour</h5>
+                                            <button class="btn btn-outline-primary select-vehicle-btn">Sélectionner</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-header bg-primary-blue text-white">
+                            <h5 class="mb-0"><i class="bi bi-calendar-date me-2"></i> Période de location</h5>
+                        </div>
+                        <div class="card-body">
+                            <form>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="pickup-date" class="form-label">Date de début</label>
+                                        <input type="date" class="form-control" id="pickup-date" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="return-date" class="form-label">Date de fin</label>
+                                        <input type="date" class="form-control" id="return-date" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="pickup-location" class="form-label">Lieu de prise en charge</label>
+                                        <select class="form-select" id="pickup-location" required>
+                                            <option value="" selected disabled>Choisissez un lieu</option>
+                                            <option value="aeroport">Aéroport Félix Houphouët-Boigny</option>
+                                            <option value="cocody">Agence Cocody</option>
+                                            <option value="plateau">Agence Plateau</option>
+                                            <option value="marcory">Agence Marcory</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

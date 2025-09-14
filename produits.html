@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Véhicules - FlexiRide</title>
+    <meta name="description" content="Découvrez notre flotte de véhicules premium : berlines, SUV, 4x4. Location de véhicules à Abidjan avec FlexiRide.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-car-front-fill me-2"></i>FlexiRide
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="produits.html">Produits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="apropos.html">À propos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item position-relative">
+                        <a class="nav-link" href="panier.html">
+                            <i class="bi bi-cart3"></i>
+                            <span class="cart-count badge bg-primary position-absolute top-0 start-100 translate-middle" style="display: none;">0</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link btn btn-primary ms-lg-3" href="produits.html">Commander</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section bg-gradient-primary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold mb-3">Notre Flotte Premium</h1>
+                    <p class="lead mb-0">Découvrez notre sélection de véhicules haut de gamme pour tous vos déplacements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="d-flex flex-wrap gap-3">
+                        <button class="btn btn-outline-primary filter-btn active" data-filter="all">
+                            <i class="bi bi-grid me-2"></i>Tous
+                        </button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="berline">
+                            <i class="bi bi-car-front me-2"></i>Berlines
+                        </button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="suv">
+                            <i class="bi bi-truck me-2"></i>SUV
+                        </button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="4x4">
+                            <i class="bi bi-geo-alt me-2"></i>4x4
+                        </button>
+                        <button class="btn btn-outline-primary filter-btn" data-filter="economique">
+                            <i class="bi bi-currency-dollar me-2"></i>Économique
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                    <div class="d-flex align-items-center gap-2">
+                        <label for="sort-select" class="form-label mb-0">Trier par:</label>
+                        <select class="form-select" id="sort-select" style="width: auto;">
+                            <option value="price-asc">Prix croissant</option>
+                            <option value="price-desc">Prix décroissant</option>
+                            <option value="name">Nom</option>
+                            <option value="category">Catégorie</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <div class="container">
+            <div class="row g-4" id="products-container">
+                <!-- Toyota Corolla -->
+                <div class="col-lg-4 col-md-6" data-category="berline" data-price="25000">
+                    <div class="card product-card h-100" data-product-id="toyota-corolla">
+                        <div class="product-badge">Populaire</div>
+                        <img src="https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="card-img-top product-image" alt="Toyota Corolla">
+                        <div class="card-body">
+                            <h5 class="card-title product-name">Toyota Corolla</h5>
+                            <p class="text-muted mb-3">Berline compacte idéale pour la ville</p>
+                            
+                            <ul class="product-features mb-3">
+                                <li><i class="bi bi-people-fill me-2"></i>5 passagers</li>
+                                <li><i class="bi bi-speedometer2 me-2"></i>Transmission automatique</li>
+                                <li><i class="bi bi-droplet-fill me-2"></i>Essence</li>
+                                <li><i class="bi bi-snow me-2"></i>Climatisation</li>
+                                <li><i class="bi bi-wifi me-2"></i>Bluetooth</li>
+                            </ul>
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">25,000 FCFA</span>
+                                <span class="badge bg-success">Disponible</span>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-primary add-to-cart">
+                                    <i class="bi bi-cart-plus me-2"></i>Ajouter au panier
+                                </button>
+                                <button class="btn btn-whatsapp product-inquiry">
+                                    <i class="bi bi-whatsapp me-2"></i>Commander par WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Toyota RAV4 -->
+                <div class="col-lg-4 col-md-6" data-category="suv" data-price="35000">
+                    <div class="card product-card h-100" data-product-id="toyota-rav4">
+                        <div class="product-badge">Recommandé</div>
+                        <img src="https://images.unsplash.com/photo-1549317336-206569e8475c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="card-img-top product-image" alt="Toyota RAV4">
+                        <div class="card-body">
+                            <h5 class="card-title product-name">Toyota RAV4</h5>
+                            <p class="text-muted mb-3">SUV polyvalent pour tous terrains</p>
+                            
+                            <ul class="product-features mb-3">
+                                <li><i class="bi bi-people-fill me-2"></i>5 passagers</li>
+                                <li><i class="bi bi-speedometer2 me-2"></i>Transmission automatique</li>
+                                <li><i class="bi bi-droplet-fill me-2"></i>Essence</li>
+                                <li><i class="bi bi-snow me-2"></i>Climatisation</li>
+                                <li><i class="bi bi-wifi me-2"></i>GPS intégré</li>
+                            </ul>
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">35,000 FCFA</span>
+                                <span class="badge bg-success">Disponible</span>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-primary add-to-cart">
+                                    <i class="bi bi-cart-plus me-2"></i>Ajouter au panier
+                                </button>
+                                <button class="btn btn-whatsapp product-inquiry">
+                                    <i class="bi bi-whatsapp me-2"></i>Commander par WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Toyota Land Cruiser -->
+                <div class="col-lg-4 col-md-6" data-category="4x4" data-price="50000">
+                    <div class="card product-card h-100" data-product-id="toyota-landcruiser">
+                        <div class="product-badge">Premium</div>
+                        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="card-img-top product-image" alt="Toyota Land Cruiser">
+                        <div class="card-body">
+                            <h5 class="card-title product-name">Toyota Land Cruiser</h5>
+                            <p class="text-muted mb-3">4x4 robuste pour aventures extrêmes</p>
+                            
+                            <ul class="product-features mb-3">
+                                <li><i class="bi bi-people-fill me-2"></i>7 passagers</li>
+                                <li><i class="bi bi-speedometer2 me-2"></i>Transmission automatique</li>
+                                <li><i class="bi bi-droplet-fill me-2"></i>Diesel</li>
+                                <li><i class="bi bi-snow me-2"></i>Climatisation</li>
+                                <li><i class="bi bi-shield-check me-2"></i>4x4 permanent</li>
+                            </ul>
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">50,000 FCFA</span>
+                                <span class="badge bg-success">Disponible</span>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-primary add-to-cart">
+                                    <i class="bi bi-cart-plus me-2"></i>Ajouter au panier
+                                </button>
+                                <button class="btn btn-whatsapp product-inquiry">
+                                    <i class="bi bi-whatsapp me-2"></i>Commander par WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hyundai Grand i10 -->
+                <div class="col-lg-4 col-md-6" data-category="economique" data-price="20000">
+                    <div class="card product-card h-100" data-product-id="hyundai-i10">
+                        <div class="product-badge">Économique</div>
+                        <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="card-img-top product-image" alt="Hyundai Grand i10">
+                        <div class="card-body">
+                            <h5 class="card-title product-name">Hyundai Grand i10</h5>
+                            <p class="text-muted mb-3">Compacte économique et maniable</p>
+                            
+                            <ul class="product-features mb-3">
+                                <li><i class="bi bi-people-fill me-2"></i>5 passagers</li>
+                                <li><i class="bi bi-speedometer2 me-2"></i>Transmission manuelle</li>
+                                <li><i class="bi bi-droplet-fill me-2"></i>Essence</li>
+                                <li><i class="bi bi-snow me-2"></i>Climatisation</li>
+                                <li><i class="bi bi-fuel-pump me-2"></i>Consommation réduite</li>
+                            </ul>
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">20,000 FCFA</span>
+                                <span class="badge bg-success">Disponible</span>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-primary add-to-cart">
+                                    <i class="bi bi-cart-plus me-2"></i>Ajouter au panier
+                                </button>
+                                <button class="btn btn-whatsapp product-inquiry">
+                                    <i class="bi bi-whatsapp me-2"></i>Commander par WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mercedes-Benz C-Class -->
+                <div class="col-lg-4 col-md-6" data-category="berline" data-price="45000">
+                    <div class="card product-card h-100" data-product-id="mercedes-cclass">
+                        <div class="product-badge">Luxe</div>
+                        <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="card-img-top product-image" alt="Mercedes-Benz C-Class">
+                        <div class="card-body">
+                            <h5 class="card-title product-name">Mercedes-Benz C-Class</h5>
+                            <p class="text-muted mb-3">Berline de luxe pour occasions spéciales</p>
+                            
+                            <ul class="product-features mb-3">
+                                <li><i class="bi bi-people-fill me-2"></i>5 passagers</li>
+                                <li><i class="bi bi-speedometer2 me-2"></i>Transmission automatique</li>
+                                <li><i class="bi bi-droplet-fill me-2"></i>Essence</li>
+                                <li><i class="bi bi-snow me-2"></i>Climatisation automatique</li>
+                                <li><i class="bi bi-star me-2"></i>Intérieur cuir</li>
+                            </ul>
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">45,000 FCFA</span>
+                                <span class="badge bg-success">Disponible</span>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-primary add-to-cart">
+                                    <i class="bi bi-cart-plus me-2"></i>Ajouter au panier
+                                </button>
+                                <button class="btn btn-whatsapp product-inquiry">
+                                    <i class="bi bi-whatsapp me-2"></i>Commander par WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ford Explorer -->
+                <div class="col-lg-4 col-md-6" data-category="suv" data-price="40000">
+                    <div class="card product-card h-100" data-product-id="ford-explorer">
+                        <div class="product-badge">Familial</div>
+                        <img src="https://images.unsplash.com/photo-1549317336-206569e8475c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="card-img-top product-image" alt="Ford Explorer">
+                        <div class="card-body">
+                            <h5 class="card-title product-name">Ford Explorer</h5>
+                            <p class="text-muted mb-3">SUV familial spacieux et confortable</p>
+                            
+                            <ul class="product-features mb-3">
+                                <li><i class="bi bi-people-fill me-2"></i>7 passagers</li>
+                                <li><i class="bi bi-speedometer2 me-2"></i>Transmission automatique</li>
+                                <li><i class="bi bi-droplet-fill me-2"></i>Essence</li>
+                                <li><i class="bi bi-snow me-2"></i>Climatisation</li>
+                                <li><i class="bi bi-bag me-2"></i>Grand coffre</li>
+                            </ul>
+                            
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="product-price">40,000 FCFA</span>
+                                <span class="badge bg-success">Disponible</span>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button class="btn btn-primary add-to-cart">
+                                    <i class="bi bi-cart-plus me-2"></i>Ajouter au panier
+                                </button>
+                                <button class="btn btn-whatsapp product-inquiry">
+                                    <i class="bi bi-whatsapp me-2"></i>Commander par WhatsApp
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section bg-gradient-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h3 class="fw-bold mb-3">Besoin d'aide pour choisir ?</h3>
+                    <p class="mb-lg-0 lead">Notre équipe est là pour vous conseiller et vous aider à trouver le véhicule parfait pour vos besoins.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <a href="contact.html" class="btn btn-secondary btn-lg px-4 me-2">
+                        <i class="bi bi-telephone me-2"></i>Nous contacter
+                    </a>
+                    <a href="https://wa.me/2250701234567" class="btn btn-whatsapp btn-lg px-4" target="_blank">
+                        <i class="bi bi-whatsapp me-2"></i>WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer pt-5 pb-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="fw-bold mb-3 text-gradient">
+                        <i class="bi bi-car-front-fill me-2"></i>FlexiRide
+                    </h5>
+                    <p class="mb-3">Leader de la location de véhicules premium à Abidjan. Nous offrons des solutions de mobilité adaptées à tous vos besoins avec un service exceptionnel.</p>
+                    <div class="social-icons">
+                        <a href="#" class="me-3" aria-label="Facebook">
+                            <i class="bi bi-facebook fs-5"></i>
+                        </a>
+                        <a href="#" class="me-3" aria-label="Instagram">
+                            <i class="bi bi-instagram fs-5"></i>
+                        </a>
+                        <a href="https://wa.me/2250701234567" class="me-3" aria-label="WhatsApp">
+                            <i class="bi bi-whatsapp fs-5"></i>
+                        </a>
+                        <a href="#" class="me-3" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Liens rapides</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Accueil</a></li>
+                        <li class="mb-2"><a href="produits.html">Produits</a></li>
+                        <li class="mb-2"><a href="apropos.html">À propos</a></li>
+                        <li class="mb-2"><a href="contact.html">Contact</a></li>
+                        <li class="mb-2"><a href="panier.html">Panier</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Contact</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill me-2"></i> 
+                            Cocody, Abidjan, Côte d'Ivoire
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone-fill me-2"></i> 
+                            <a href="tel:+2250701234567">+225 07 01 23 45 67</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill me-2"></i> 
+                            <a href="mailto:contact@flexiride.ci">contact@flexiride.ci</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-whatsapp me-2"></i> 
+                            <a href="https://wa.me/2250701234567" target="_blank">Commander par WhatsApp</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4 mb-4">
+                    <h5 class="fw-bold mb-3">Horaires</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">Lundi - Vendredi: 8h - 18h</li>
+                        <li class="mb-2">Samedi: 9h - 13h</li>
+                        <li class="mb-2">Dimanche: Sur rendez-vous</li>
+                        <li class="mb-2">
+                            <small class="text-muted">
+                                <i class="bi bi-info-circle me-1"></i>
+                                Service d'urgence 24/7
+                            </small>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">&copy; 2024 FlexiRide. Tous droits réservés.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">
+                        Conçu avec <i class="bi bi-heart-fill text-danger"></i> pour Abidjan
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+        // Filtrage des produits
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const products = document.querySelectorAll('[data-category]');
+            const sortSelect = document.getElementById('sort-select');
+
+            // Filtrage par catégorie
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const filter = this.dataset.filter;
+                    
+                    // Mise à jour des boutons actifs
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    // Filtrage des produits
+                    products.forEach(product => {
+                        if (filter === 'all' || product.dataset.category === filter) {
+                            product.style.display = 'block';
+                        } else {
+                            product.style.display = 'none';
+                        }
+                    });
+                });
+            });
+
+            // Tri des produits
+            sortSelect.addEventListener('change', function() {
+                const sortBy = this.value;
+                const container = document.getElementById('products-container');
+                const productElements = Array.from(products);
+                
+                productElements.sort((a, b) => {
+                    switch(sortBy) {
+                        case 'price-asc':
+                            return parseInt(a.dataset.price) - parseInt(b.dataset.price);
+                        case 'price-desc':
+                            return parseInt(b.dataset.price) - parseInt(a.dataset.price);
+                        case 'name':
+                            return a.querySelector('.product-name').textContent.localeCompare(b.querySelector('.product-name').textContent);
+                        case 'category':
+                            return a.dataset.category.localeCompare(b.dataset.category);
+                        default:
+                            return 0;
+                    }
+                });
+                
+                // Réorganiser les éléments dans le DOM
+                productElements.forEach(product => {
+                    container.appendChild(product);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
